@@ -1,2 +1,1 @@
-# Nexora
-NEXORA is an AI‑powered productivity platform inspired by iOS Fitness, built to track consistency in work and learning. It normalizes to‑do lists, rewards completion with points, streaks, and badges, integrates calendars and notes, and uses AI to evaluate progress and resumes—turning productivity into a measurable habit.
+NEXORA is an AI‑powered, all‑in‑one productivity and growth platform that unifies tasks, calendars, notes, and progress tracking into a single intelligent dashboard. It motivates consistency through points, streaks, and insights, helping users build better habits and optimize work, learning, and long‑term growth.
