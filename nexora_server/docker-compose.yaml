@@ -1,0 +1,44 @@
+services:
+  # Development services
+  postgres:
+    image: pgvector/pgvector:pg16
+    ports:
+      - "8090:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: nexora
+      POSTGRES_PASSWORD: "Su8h3fQY_3T96Nv8t2WTg691ew5M8uA0"
+    volumes:
+      - nexora_data:/var/lib/postgresql/data
+
+  redis:
+    image: redis:6.2.6
+    ports:
+      - "8091:6379"
+    command: redis-server --requirepass "PRC9fqKxiVggTQtOz5mm9Z2ZI3cwhnuS"
+    environment:
+      - REDIS_REPLICATION_MODE=master
+
+  # Test services
+  postgres_test:
+    image: pgvector/pgvector:pg16
+    ports:
+      - "9090:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: nexora_test
+      POSTGRES_PASSWORD: "8q2t0fAA7byoN01ySDpDBzh8Jta3OAS-"
+    volumes:
+      - nexora_test_data:/var/lib/postgresql/data
+
+  redis_test:
+    image: redis:6.2.6
+    ports:
+      - "9091:6379"
+    command: redis-server --requirepass "AB6tx4M6iCrg54OvWySEepz6AayjYdxb"
+    environment:
+      - REDIS_REPLICATION_MODE=master
+
+volumes:
+  nexora_data:
+  nexora_test_data:
