@@ -1,0 +1,1 @@
+NEXORA is an AI‑powered, all‑in‑one productivity and growth platform that unifies tasks, calendars, notes, and progress tracking into a single intelligent dashboard. It motivates consistency through points, streaks, and insights, helping users build better habits and optimize work, learning, and long‑term growth.
